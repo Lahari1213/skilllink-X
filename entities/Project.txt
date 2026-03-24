@@ -1,0 +1,85 @@
+{
+  "name": "Project",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Project title"
+    },
+    "description": {
+      "type": "string",
+      "description": "Detailed project description"
+    },
+    "required_skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Skills required for the project"
+    },
+    "budget_min": {
+      "type": "number",
+      "description": "Minimum budget"
+    },
+    "budget_max": {
+      "type": "number",
+      "description": "Maximum budget"
+    },
+    "deadline": {
+      "type": "string",
+      "format": "date",
+      "description": "Project deadline"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "Web Development",
+        "Mobile Apps",
+        "AI/ML",
+        "UI/UX",
+        "Blockchain",
+        "Data Science",
+        "DevOps",
+        "Other"
+      ],
+      "description": "Project category"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "open",
+        "in_progress",
+        "completed",
+        "cancelled"
+      ],
+      "default": "open",
+      "description": "Current project status"
+    },
+    "client_email": {
+      "type": "string",
+      "description": "Email of the client who posted"
+    },
+    "client_name": {
+      "type": "string",
+      "description": "Name of the client"
+    },
+    "assigned_freelancer_email": {
+      "type": "string",
+      "description": "Email of assigned freelancer"
+    },
+    "assigned_freelancer_name": {
+      "type": "string",
+      "description": "Name of assigned freelancer"
+    },
+    "progress": {
+      "type": "number",
+      "default": 0,
+      "description": "Project progress percentage"
+    }
+  },
+  "required": [
+    "title",
+    "description",
+    "category"
+  ]
+}

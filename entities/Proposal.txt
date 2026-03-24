@@ -1,0 +1,59 @@
+{
+  "name": "Proposal",
+  "type": "object",
+  "properties": {
+    "project_id": {
+      "type": "string",
+      "description": "ID of the project"
+    },
+    "project_title": {
+      "type": "string",
+      "description": "Title of the project"
+    },
+    "freelancer_email": {
+      "type": "string",
+      "description": "Email of the freelancer"
+    },
+    "freelancer_name": {
+      "type": "string",
+      "description": "Name of the freelancer"
+    },
+    "description": {
+      "type": "string",
+      "description": "Proposal description"
+    },
+    "proposed_budget": {
+      "type": "number",
+      "description": "Proposed budget"
+    },
+    "estimated_timeline": {
+      "type": "string",
+      "description": "Estimated timeline"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "accepted",
+        "rejected"
+      ],
+      "default": "pending",
+      "description": "Proposal status"
+    },
+    "freelancer_skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Freelancer skills"
+    },
+    "freelancer_rating": {
+      "type": "number",
+      "description": "Freelancer rating"
+    }
+  },
+  "required": [
+    "project_id",
+    "description"
+  ]
+}

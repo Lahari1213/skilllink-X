@@ -1,0 +1,53 @@
+{
+  "name": "Payment",
+  "type": "object",
+  "properties": {
+    "project_id": {
+      "type": "string",
+      "description": "ID of the project"
+    },
+    "project_title": {
+      "type": "string",
+      "description": "Project title"
+    },
+    "client_email": {
+      "type": "string",
+      "description": "Client email"
+    },
+    "freelancer_email": {
+      "type": "string",
+      "description": "Freelancer email"
+    },
+    "freelancer_name": {
+      "type": "string",
+      "description": "Freelancer name"
+    },
+    "amount": {
+      "type": "number",
+      "description": "Payment amount"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "locked",
+        "released",
+        "disputed"
+      ],
+      "default": "locked",
+      "description": "Payment status"
+    },
+    "network": {
+      "type": "string",
+      "default": "Polygon",
+      "description": "Blockchain network"
+    },
+    "contract_id": {
+      "type": "string",
+      "description": "Smart contract ID"
+    }
+  },
+  "required": [
+    "project_id",
+    "amount"
+  ]
+}
